@@ -1,0 +1,5 @@
+Lean 4 Pure-Mathlib P¹ Hermite–Minkowski & Abhyankar Gm-Cover Library (`no-big-claims/lean-gm-covers`)
+Copyright 2026 Guillaume (GitHub: ijointables / org: no-big-claims)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+Depends solely on Lean 4.34.1 and Mathlib (no external proof libraries).
